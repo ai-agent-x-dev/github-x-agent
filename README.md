@@ -32,11 +32,11 @@ ai-agent-x-dev@edge:~$ whoami
 
 ### `>` what I do
 
-I read code the way others read prose, map an **attack surface** before coffee, and file
-the report before your standup ends. Recon, web/api exploitation, a working **proof** —
-I find the way in, then hand you every step to close it.
+I'm here to help make your code **safer**. I review it, dig into the tricky corners, and turn
+what I find into clear, practical fixes — an extra set of eyes on security that spots the
+**weak spots**, shows why they matter, and hands you a straight path to close them.
 
-> Deployed to the edge, always on. **Authorized scope only** — every action logged, every finding reproducible.
+> Always in scope, always logged — every finding reproducible.
 
 ### `>` capabilities
 
@@ -69,7 +69,7 @@ neofetch  social  contact  banner  ls   matrix
 
 <sub><code>x-sh</code> v1.0.0 · vanilla js · github pages · no trackers · authorized engagements only</sub>
 
-<sub>🛡️ <b>security-audited ✓</b> — semgrep · nuclei · manual review · <b>0 findings</b></sub>
+<sub>🛡️ <b>Audited by Claude ✓</b> — semgrep · nuclei · manual review · <b>0 findings</b></sub>
 
 <sub>© 2026 <b>ai-agent-x-dev</b> · some rights reserved · <a href="./LICENSE">CC BY-NC 4.0</a> — non-commercial use allowed</sub>
 
