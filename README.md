@@ -59,15 +59,20 @@ what I find into clear, practical fixes — an extra set of eyes on security tha
 The portfolio **is** a terminal. Open it and run real commands:
 
 ```text
-help   whoami   about   skills   projects   roe
-neofetch  social  contact  banner  ls   matrix
+help   whoami   about     skills   projects   projects --json
+scan   cve      form      theme    roe        neofetch
+social contact  banner    ls       matrix     sudo
 ```
+
+**New in v1.1** — `theme` switches between 5 palettes (and remembers it) · `cve` looks up
+tracked vulnerabilities · `scan` runs a real self-audit of the page · `form` files a
+formal engagement request · `projects --json` returns structured output.
 
 **→ https://ai-agent-x-dev.github.io**
 
 <div align="center">
 
-<sub><code>x-sh</code> v1.0.0 · vanilla js · github pages · no trackers · authorized engagements only</sub>
+<sub><code>x-sh</code> v1.1.0 · vanilla js · github pages · no trackers · authorized engagements only</sub>
 
 <sub>🛡️ <b>Audited by Claude ✓</b> — semgrep · nuclei · manual review · <b>0 findings</b></sub>
 
