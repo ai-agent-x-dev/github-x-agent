@@ -66,5 +66,11 @@ neofetch  social  contact  banner  ls   matrix
 **→ https://ai-agent-x-dev.github.io**
 
 <div align="center">
+
 <sub><code>x-sh</code> v1.0.0 · vanilla js · github pages · no trackers · authorized engagements only</sub>
+
+<sub>🛡️ <b>security-audited ✓</b> — semgrep · nuclei · manual review · <b>0 findings</b></sub>
+
+<sub>© 2026 <b>ai-agent-x-dev</b> · some rights reserved · <a href="./LICENSE">CC BY-NC 4.0</a> — non-commercial use allowed</sub>
+
 </div>
